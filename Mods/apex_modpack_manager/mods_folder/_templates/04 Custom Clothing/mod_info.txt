@@ -8,4 +8,4 @@ made_for_game = 0.77.002
 # Settings the player can change with the gear in the Mod Manager:
 #   setting = key | type | default | min | max | label
 #   types: on/off, number, percent, 1 in n, seconds, decimal
-setting = allure | number | 5 | 0 | 100 | Allure bonus
+setting = allure | number | 5 | -100 | 100 | Allure bonus

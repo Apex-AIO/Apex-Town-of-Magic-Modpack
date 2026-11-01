@@ -14,6 +14,7 @@
 #   apex_on_new_game(func)  apex_on_load(func)  apex_on_wakeup(func)  apex_on_label("label name", func)
 #   apex_every(seconds, func)                          run func every few seconds while playing
 #   apex_wakeup_scene("my label", chance=0.2)          play your own scene (a label) on some quiet mornings
+#   apex_add_item("i_book_alchemy", 1, "alchemy_shop")  apex_remove_item("i_coin", 5)     game items by name, any inventory
 #   apex_give_gold(500)                                give Celica gold
 #   apex_export("celica_top_normal")                   copy matching game pictures to mods/_exported (to edit them)
 #   apex_game_version()                                the game's version, e.g. "0.77.002"
@@ -138,6 +139,23 @@ init -900 python:
         apex_mod_problem("icon '%s' not found - put the picture in your mod folder (e.g. mods/%s/%s)" % (icon, mod, icon), mod)
         return "ICON/attire_tanktop.png"
 
+    def _ak_resolve(value, mod):
+        """game items can be written as text ("i_enchantedthread"): the game creates them after mods load, so the real
+        item is looked up here, when the clothing is installed"""
+        if isinstance(value, str):
+            if value.startswith("i_"):
+                it = getattr(store, value, None)
+                if it is None:
+                    apex_mod_problem("item '%s' does not exist in this game (check the spelling, e.g. i_enchantedthread)" % value, mod)
+                    return value
+                return it
+            return value
+        if isinstance(value, _ak_b.dict):
+            return _ak_b.dict((k, _ak_resolve(v, mod)) for k, v in value.items())
+        if isinstance(value, (_ak_b.list, _ak_b.tuple)):
+            return type(value)(_ak_resolve(v, mod) for v in value)
+        return value
+
     def _ak_check_stats(mod, stats):
         good = {}
         for k, v in (stats or {}).items():
@@ -200,12 +218,13 @@ init -900 python:
                 block_area = [a.split("|")[0] + "|1"]
         else:
             areas = _ak_area_list(mod, "equip_area", equip_area)
-            if not areas:
-                apex_mod_problem("apex_add_clothing('%s'): equip_area has no valid area" % item_id, mod)
-                return
         blocks = _ak_area_list(mod, "block_area", block_area)
-        word = areas[0].split("|")[0]
-        if word in ("top", "bottom", "feet") and not renpy.loadable("images/CHAR/celica/celica_%s_%s-530-530-1.png" % (word, picture)):
+        if not areas and not blocks:
+            apex_mod_problem("apex_add_clothing('%s'): needs at least one valid area in equip_area or block_area (an item with "
+                             "neither is not shown in the clothing menu)" % item_id, mod)
+            return
+        word = areas[0].split("|")[0] if areas else blocks[0].split("|")[0]
+        if areas and word in ("top", "bottom", "feet") and not renpy.loadable("images/CHAR/celica/celica_%s_%s-530-530-1.png" % (word, picture)):
             apex_mod_problem("no picture of Celica standing in '%s': add images/CHAR/celica/celica_%s_%s-530-530-1.png "
                              "to your mod (other poses are optional)" % (name, word, picture), mod)
         if properties is None:
@@ -214,10 +233,10 @@ init -900 python:
             props = list(properties)
             if "equipable" not in props:
                 props.insert(0, "equipable")
-        ex = {"name": picture, "equip_area": areas, "stripable": bool(stripable), "molestable": bool(molestable)}
+        ex = {"name": picture, "equip_area": list(areas), "stripable": bool(stripable), "molestable": bool(molestable)}
         if blocks:
             ex["block_area"] = blocks
-        if isinstance(extra, dict):
+        if isinstance(extra, _ak_b.dict):
             for k, v in extra.items():
                 if k not in ("name", "equip_area", "block_area"):
                     ex[k] = v
@@ -263,7 +282,7 @@ init -900 python:
                 item.refresh_imagetext()
                 item.order, item.rarity, item.cost = s.get("order") or 9000, 1, 0
                 item.properties = list(s["props"])
-                item.equip_extra = dict(s["extra"])
+                item.equip_extra = _ak_resolve(s["extra"], s["mod"])
                 new = _ak_stat_dict(s["stats"], s["regen"])
                 if getattr(item, "equip_attribure_dict", None) != new and not is_equiped(item):
                     item.equip_attribure_dict = new
@@ -325,6 +344,48 @@ init -900 python:
             inventory_add(store.inventory, store.i_coin, int(amount))
         except Exception as e:
             apex_mod_problem("apex_give_gold: %s" % e, _ak_mod(mod))
+
+    def _ak_find_item(mod, item, fname):
+        if isinstance(item, str):
+            it = getattr(store, item, None)
+            if it is None or not isinstance(it, store.Item):
+                apex_mod_problem("%s: no game item called '%s' (names look like i_book_alchemy)" % (fname, item), mod)
+                return None
+            return it
+        if isinstance(item, store.Item):
+            return item
+        apex_mod_problem("%s: give an item name in quotes, like \"i_book_alchemy\"" % fname, mod)
+        return None
+
+    def _ak_find_inv(mod, inv, fname):
+        if inv in (None, "", "player", "inventory"):
+            return store.inventory
+        obj = getattr(store, str(inv), None) if isinstance(inv, str) else inv
+        if obj is None or not hasattr(obj, "count"):
+            apex_mod_problem("%s: no inventory called '%s' (use \"player\", or a shop like \"alchemy_shop\")" % (fname, inv), mod)
+            return None
+        return obj
+
+    def apex_add_item(item, amount=1, inventory="player", mod=None):
+        """put a game item in an inventory: apex_add_item("i_book_alchemy", 1, "alchemy_shop").  The item and inventory are
+        given as text in quotes, so it also works from your mod's startup code; run it from apex_on_new_game / apex_on_load / apex_every"""
+        mod = _ak_mod(mod)
+        try:
+            it, inv = _ak_find_item(mod, item, "apex_add_item"), _ak_find_inv(mod, inventory, "apex_add_item")
+            if it is not None and inv is not None:
+                inventory_add(inv, it, int(amount))
+        except Exception as e:
+            apex_mod_problem("apex_add_item: %s" % e, mod)
+
+    def apex_remove_item(item, amount=1, inventory="player", mod=None):
+        """take a game item out of an inventory (same names as apex_add_item)"""
+        mod = _ak_mod(mod)
+        try:
+            it, inv = _ak_find_item(mod, item, "apex_remove_item"), _ak_find_inv(mod, inventory, "apex_remove_item")
+            if it is not None and inv is not None:
+                inventory_rem(inv, it, int(amount))
+        except Exception as e:
+            apex_mod_problem("apex_remove_item: %s" % e, mod)
 
     def apex_export(name_part):
         """copy every game picture whose name contains name_part to mods/_exported/ (keeps the game's folders)"""

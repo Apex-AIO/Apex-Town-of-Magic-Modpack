@@ -836,8 +836,8 @@ screen apex_modpack_manager():
     $ vi = apex_mm_version()
     $ total, running, bad = apex_um_counts()
 
-    add gui.main_menu_background at Transform(blur=18)
-    add Solid("#0b0910ea")
+    add gui.main_menu_background
+    add Solid("#0b0910f2")       # no blur: blur needs a graphics feature (mipmaps) some systems lack, which crashed this screen with HD pictures on
 
     # ---------------- sidebar
     fixed:

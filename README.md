@@ -16,12 +16,12 @@
 
 | Download | What's inside | Last updated | Version | Size |
 |---|---|:-:|:-:|--:|
-| **Apex_Modpack** | All 15 mods + the Mod Manager + the mods folder (templates and the modding guide) | 2026-10-29 | v1.6.1 | 0.4 MB |
+| **Apex_Modpack** | All 15 mods + the Mod Manager + the mods folder (templates and the modding guide) | 2026-11-02 | v1.6.2 | 0.4 MB |
 | **Apex_HD_Pack** part 1 of 3 | HD pictures for the HD x8 project (add-on, needs the modpack) | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 1.9 GB |
 | **Apex_HD_Pack** part 2 of 3 | HD pictures, continued. Install all three parts. | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 1.9 GB |
 | **Apex_HD_Pack** part 3 of 3 | HD pictures, the last part. | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 22 MB |
 
-<sub>The HD Pack did not change in 1.6.1: use the three parts from the [v1.5.2 release](../../releases/tag/v1.5.2). Install steps are on the release page. Made for Town of Magic 0.77.002.</sub>
+<sub>The HD Pack did not change in 1.6.2: use the three parts from the [v1.5.2 release](../../releases/tag/v1.5.2). Install steps are on the release page. Made for Town of Magic 0.77.002.</sub>
 
 ### ☕ Enjoying it?
 Please support the game's developer, Deimus, first. If you'd still like to support the modpack's future development:
@@ -46,7 +46,7 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <img src="docs/images/progress.svg?v=335df509" alt="HD project progress" width="820">
 
-<sub>An estimate of every game asset (the end goal). Updated with every release - v1.6.1, 29 Oct 2026.</sub>
+<sub>An estimate of every game asset (the end goal). Updated with every release - v1.6.2, 2 Nov 2026.</sub>
 
 #### CHARACTERS
 <sub>every pose, face, outfit and animation frame of every character and creature</sub>
@@ -366,7 +366,7 @@ init python:
                       stats={"allure": 5})
 ```
 
-**Exact version** (the game's own fields): `equip_area=["top|0", "sleeves|1"]` is where it is worn (the first entry is the main area), `block_area=["top|1"]` is what it covers so nothing else fits there. Areas are `top`, `bottom`, `feet`, `head`, `sleeves`, each with a layer `|0` (inner) or `|1` (outer). Optional: `order`, `properties`, `stripable`, `molestable`, `extra={...}`.
+**Exact version** (the game's own fields): `equip_area=["top|0", "sleeves|1"]` is where it is worn (the first entry is the main area), `block_area=["top|1"]` is what it covers so nothing else fits there. Areas are `top`, `bottom`, `feet`, `head`, `sleeves`, each with a layer `|0` (inner) or `|1` (outer). Optional: `order`, `properties`, `stripable`, `molestable`, `extra={...}`. `equip_area=[]` is allowed when `block_area` is set (it hides what it covers). Game items inside `extra` are written as text, e.g. `extra={"extra_cost": [("i_enchantedthread", 1)]}`. Stats can be negative (set the setting's min in `mod_info.txt` below 0).
 
 The game draws clothing as its own picture on top of Celica, **one picture per pose**:
 
@@ -418,6 +418,7 @@ Types: `on/off`, `number`, `percent`, `1 in n`, `seconds`, `decimal`. In your sc
 | `apex_log("text")` | a line in `log.txt` in your mod folder |
 | `apex_add_accessory(...)` / `apex_add_clothing(...)` | new items |
 | `apex_give("id")` / `apex_give_gold(100)` | give an item again / give gold |
+| `apex_add_item("i_book_alchemy", 1, "alchemy_shop")` / `apex_remove_item("i_coin", 5)` | add or remove any game item (names in quotes, inventory `"player"` by default); use from `apex_on_new_game`, `apex_on_load` or `apex_every` |
 | `apex_on_new_game(f)` / `apex_on_load(f)` / `apex_on_wakeup(f)` | run your function at those moments |
 | `apex_on_label("label", f)` / `apex_every(10, f)` | when the game reaches a label / every 10 seconds |
 | `apex_wakeup_scene("label", chance)` | your scene on some quiet mornings |
@@ -702,6 +703,10 @@ Move around the map with **W, A, S, D** as well as the arrow keys. The big purpl
 
 <details>
 <summary><b>Changelog</b></summary>
+
+**v1.6.2**
+- Fixed: the Mod Manager crashed on some systems (a missing graphics feature) when HD pictures were on: its background is no longer blurred
+- New: `apex_add_item` / `apex_remove_item` for mods; custom clothing accepts an empty `equip_area` when `block_area` is set, item names as text in `extra` (e.g. `extra_cost`), and the clothing template allows negative stats
 
 **v1.6.1**
 - New: custom clothing can use the game's own fields: `apex_add_clothing(... equip_area=[...], block_area=[...], order=..., properties=[...], stripable=..., molestable=..., extra={...})`; `area=` still works. Mistyped areas are explained in the Mod Manager

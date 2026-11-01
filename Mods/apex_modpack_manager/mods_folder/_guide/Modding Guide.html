@@ -120,7 +120,7 @@ your mod: mods/My Mod/images/CHAR/celica/celica_top_normal-530-530-1.png</pre>
     apex_add_clothing("red_top", "Red Top", area="top", picture="redtop",
                       icon="icon_redtop.png", description="A bright red top.",
                       stats={"allure": 5})</pre>
-<p><b>Exact version</b> (the game's own fields): <code>equip_area=["top|0", "sleeves|1"]</code> is where it is worn (the first entry is the main area), <code>block_area=["top|1"]</code> is what it covers so nothing else fits there. Areas are <code>top</code>, <code>bottom</code>, <code>feet</code>, <code>head</code>, <code>sleeves</code>, each with a layer <code>|0</code> (inner) or <code>|1</code> (outer). Optional: <code>order</code>, <code>properties</code>, <code>stripable</code>, <code>molestable</code>, <code>extra={...}</code>.</p>
+<p><b>Exact version</b> (the game's own fields): <code>equip_area=["top|0", "sleeves|1"]</code> is where it is worn (the first entry is the main area), <code>block_area=["top|1"]</code> is what it covers so nothing else fits there. Areas are <code>top</code>, <code>bottom</code>, <code>feet</code>, <code>head</code>, <code>sleeves</code>, each with a layer <code>|0</code> (inner) or <code>|1</code> (outer). Optional: <code>order</code>, <code>properties</code>, <code>stripable</code>, <code>molestable</code>, <code>extra={...}</code>. <code>equip_area=[]</code> is allowed when <code>block_area</code> is set. Game items inside <code>extra</code> are written as text, e.g. <code>extra={"extra_cost": [("i_enchantedthread", 1)]}</code>. Stats can be negative (set the setting's min in <code>mod_info.txt</code> below 0).</p>
 <p>The game draws each piece of clothing as its own picture on top of Celica, <b>one picture per pose</b>:</p>
 <table>
 <tr><th>area</th><th>word in the picture name</th><th>standing picture</th></tr>
@@ -152,6 +152,7 @@ label my_scene:
 <tr><td><code>apex_add_clothing(...)</code></td><td>a new piece of clothing</td></tr>
 <tr><td><code>apex_give("id")</code></td><td>give one of your items again</td></tr>
 <tr><td><code>apex_give_gold(100)</code></td><td>give gold</td></tr>
+<tr><td><code>apex_add_item("i_book_alchemy", 1, "alchemy_shop")</code> / <code>apex_remove_item("i_coin", 5)</code></td><td>add or remove any game item (names in quotes; inventory <code>"player"</code> by default). Use from <code>apex_on_new_game</code>, <code>apex_on_load</code> or <code>apex_every</code></td></tr>
 <tr><td><code>apex_on_new_game(func)</code></td><td>run your function once when a new game starts</td></tr>
 <tr><td><code>apex_on_load(func)</code></td><td>run it every time a save is loaded</td></tr>
 <tr><td><code>apex_on_wakeup(func)</code></td><td>run it every morning</td></tr>
