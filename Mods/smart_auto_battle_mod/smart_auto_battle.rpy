@@ -33,7 +33,7 @@ init 998 python:
                          'refresh_gui_screen', 'get_random_list_element', 'Status', 'Item'])
 
 # ... and this wraps it AFTER Nel's Auto Battler has (so Nel's own turns are passed to her code untouched)
-init 1000 python:
+init 999 python:      # after nel_taunt (same priority, file name order: nel_taunt < smart_auto_battle)
     if SA_OK:
         import builtins as _sa_bt, time as _sa_time, random as _sa_random
 

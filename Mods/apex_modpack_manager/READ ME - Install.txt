@@ -1,4 +1,4 @@
-APEX'S MODPACK for Town of Magic  (made for game version 0.77.002)
+APEX'S MODPACK for Town of Magic  (made for game version 0.77.506)
 ===================================================================
 
 INSTALL (drag and drop)

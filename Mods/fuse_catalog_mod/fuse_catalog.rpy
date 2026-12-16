@@ -18,6 +18,10 @@ init 6 python:
         def apex_fuse_craftable():
             """[(item 1, item 2, result)] the player can fuse now, in the game's own recipe order"""
             out = []
+            # Ren'Py's screen prediction runs every branch of a screen's "if", also on the main menu where the game's
+            # items don't exist yet: only read the recipes while the Fuse screen is really open
+            if store.main_menu or not is_fuse_menu_active():
+                return out
             try:
                 usable = list(print_inventory_and_equip_unique_list_for_fusion())
                 for r in print_fusion_recipe_list():

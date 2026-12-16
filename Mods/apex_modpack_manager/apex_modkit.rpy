@@ -17,7 +17,7 @@
 #   apex_add_item("i_book_alchemy", 1, "alchemy_shop")  apex_remove_item("i_coin", 5)     game items by name, any inventory
 #   apex_give_gold(500)                                give Celica gold
 #   apex_export("celica_top_normal")                   copy matching game pictures to mods/_exported (to edit them)
-#   apex_game_version()                                the game's version, e.g. "0.77.002"
+#   apex_game_version()                                the game's version, e.g. "0.77.506"
 # Your mod's name is found automatically (from its folder), you never need to type it.
 
 init -999 python:

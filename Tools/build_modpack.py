@@ -112,6 +112,12 @@ def main():
     mods = [(m, expand(m["files"])) for m in man["modules"]]
     hd_src = os.path.normpath(os.path.join(MODS, man["hd_archive"]["folder"]))
     every = [p for p, _ in core] + [p for _, fl in mods for p, _ in fl] + [os.path.join(MODS, "modpack.json")]
+    try:                                   # HD files a game update made outdated: re-rendered ones leave the list
+        sys.path.insert(0, os.path.join(WS, "Tools", "upscale"))
+        import hd_stale as _hd_stale
+        print(f"HD pictures waiting for a redo after a game update: {_hd_stale.write()}")
+    except Exception as e:  # noqa: BLE001  any failure here stops the build with its reason
+        sys.exit(f"hd_stale.py failed: {e}")
     try:
         sys.path.insert(0, os.path.join(WS, "Tools", "art"))
         import progress as _progress

@@ -137,6 +137,10 @@ init 6 python:
 
         def _is_after_load():
             APEX_INV_VIEW["tab"] = None
+            # a save from an older game version is upgraded by the game's own "after_load" label, which runs AFTER
+            # these callbacks and refreshes the inventory itself: calling game code before that upgrade fails
+            if getattr(store, "save_version", None) != config.version:
+                return
             try:
                 update_inventory_frame_items()
             except Exception as e:

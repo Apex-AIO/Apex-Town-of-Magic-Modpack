@@ -1,4 +1,4 @@
-CLOTHING REMOVER MOD for Town of Magic (made for 0.77.002)
+CLOTHING REMOVER MOD for Town of Magic (made for 0.77.506)
 =========================================================
 What it does
   Adds six pieces to Celica's Equip > Appearance tab. They are added to your inventory
@@ -24,6 +24,15 @@ What it does
   To swap back, equip any other top/bra/pants/panties/shoes. Or click the red X again to take it
   off, and her default clothes come back. Outfit sets can include the red X pieces.
 
+Click-to-Remove Clothing (its own switch in the Mod Manager)
+  In Equip > Appearance, click a piece in the EQUIPPED list to take it off; click it again to put it
+  back. Her stats stay the same. The piece stays off after battles, at the tailor and with the garment
+  guardian, until you click it again or change clothes.
+
+Switching a mod off
+  Turn Clothing Remover or Combat Helpers off in the Mod Manager and its pieces leave your inventory
+  (and come off Celica) at the next start. Turn it back on and they return.
+
 Install
   Copy the  clothing_remover  folder and tom_mod_guard.rpy into the game's  game  folder, so you get
   game/clothing_remover/clothing_remover.rpy and game/tom_mod_guard.rpy. Then start the game.
@@ -38,7 +47,7 @@ Works with the h-scene loop mod and on the vanilla game.
 Safety check (tom_mod_guard.rpy - included with every one of these mods, all copies identical)
   Copy tom_mod_guard.rpy into the game folder too (overwrite it if another mod already put it there).
   On every start it checks that the game functions this mod hooks into are exactly the ones it was made for
-  (game 0.77.002). If a game update changed them, the mod switches itself OFF and the game runs normally,
+  (game 0.77.506). If a game update changed them, the mod switches itself OFF and the game runs normally,
   and game/tom_mod_report.txt lists exactly what changed - send that file to get the mod updated.
   Switches (create an empty file with this name in the game folder):
     tom_mods_off.txt        turns every mod off

@@ -26,20 +26,20 @@ init 0 python:
     import builtins as _tg_b       # in Ren'Py scripts dict/list are Ren'Py's own types: check against the real ones
 
     TOM_GUARD_VERSION = 3
-    TOM_TESTED_GAME = "0.77.002"
+    TOM_TESTED_GAME = "0.77.506"
 
-    # function name -> fingerprint on 0.77.002 (filled in from a recorded run)
+    # function name -> fingerprint on 0.77.506 (filled in from a recorded run)
     TOM_FINGERPRINTS = {
         "inventory_add": "1f7655163de8",    # inventory.rpy:260
         "add_to_reward_dict": "ad91d22a66d6",    # procedures.rpy:1536
         "battle_ally_get_win_reward": "f19d97742d45",    # renpy_battle.rpy:8695
         "update_inventory_frame_items": "fe49107e27cb",    # procedures.rpy:1885
         "equipment_are_empty": "d869cfd4a960",    # procedures.rpy:2071
-        "image_add_composite_path": "1f6d4a36b344",    # animations.rpy:421
+        "image_add_composite_path": "5627c456c854",    # animations.rpy:421
         "list_files_match": "e80339dd6427",    # procedures.rpy:2865
         "list_files_regex": "69d593230ea8",    # procedures.rpy:2845
         "list_files_containing": "08436d46974c",    # procedures.rpy:2869
-        "enemimage": "3851ac5cb260",    # screen_controller.rpy:1276
+        "enemimage": "0635de2916a3",    # screen_controller.rpy:1276
         "clothes_dict_set": "57840873f497",    # clothes.rpy:27
         "clothes_equip": "591c72d60bdb",    # clothes.rpy:497
         "clothes_redress_item": "fb16f80c8827",    # clothes.rpy:249
@@ -48,10 +48,10 @@ init 0 python:
         "equip_procedure": "6bec6055c892",    # equip_inventory.rpy:189
         "refresh_attire_dict": "18de4def2e79",    # clothes.rpy:429
         "clothes_redress_all": "ee74b495e522",    # clothes.rpy:301
-        "Item": "916e549c3199",    #
+        "Item": "f3ed660a76df",    #
         "Equip_Inventory": "1f9ac58003b6",    #
         "enemy_decides": "5a426adba885",    # enemy.rpy:358
-        "enemy_is_playable": "64e3499325db",    # enemy.rpy:3370
+        "enemy_is_playable": "d9cc7878e5ea",    # enemy.rpy:3348
         "get_button_keysymlist": "a7b0abf20266",    # keymaps.rpy:6
         "enemy_mod_hp": "d3d7b648db6c",    # enemy.rpy:1671
         "body_influencelvl_mod": "322056f69bed",    # body_influence.rpy:463

@@ -1,7 +1,7 @@
 {
  "name": "Apex's Modpack",
- "version": "1.6.2",
- "made_for_game": "0.77.002",
+ "version": "1.7.0",
+ "made_for_game": "0.77.506",
  "tip_url": "https://buymeacoffee.com/apex_modding",
  "core": {
   "rev": "2.7",
@@ -222,8 +222,8 @@
    "id": "clothing_remover",
    "title": "Clothing Remover",
    "category": "Clothing",
-   "rev": "1.6",
-   "desc": "Red-X Shoes / Top / Pants items fully remove that clothing, including its protective combat states, so she stays exposed.",
+   "rev": "1.7",
+   "desc": "Red-X Shoes / Top / Pants items fully remove that clothing, including its protective combat states, so she stays exposed. Switched off, the red-X items leave the inventory.",
    "files": {
     "clothing_remover_mod/clothing_remover/clothing_remover.rpy": "apex_modpack/clothing_remover.rpy",
     "clothing_remover_mod/clothing_remover/xr_icon.png": "clothing_remover/xr_icon.png",
@@ -243,6 +243,15 @@
      "help": "100% = Allure and Lewdness +25; Willpower, Cooldown, Arcane and Speed -25."
     }
    ]
+  },
+  {
+   "id": "clothing_click",
+   "title": "Click-to-Remove Clothing",
+   "category": "Clothing",
+   "rev": "1.0",
+   "desc": "Equip > Appearance: click a worn piece to take it off, click again to put it back. Her stats stay the same, and the piece stays off after battles until you click it or change clothes.",
+   "files": {},
+   "settings": []
   },
   {
    "id": "hscene_loop",
@@ -308,10 +317,11 @@
    "title": "HD x8 Upscale Project",
    "category": "Engine",
    "wip": "VERY EARLY WIP",
-   "rev": "0.7",
+   "rev": "0.8",
    "desc": "AI-upscaled HD pictures (x8), added a block at a time: characters and backgrounds so far (see the HD Project page). Used when the window is bigger than 1066x600. Needs the HD pack. Switch HD on or off in game with F8 or the HD Toggle button.",
    "files": {
     "hd_sprites_mod/hd_sprites.rpy": "apex_modpack/hd_sprites.rpy",
+    "hd_sprites_mod/hd_stale.rpy": "apex_modpack/hd_stale.rpy",
     "hd_sprites_mod/images/": "images/",
     "hd_sprites_mod/gui/": "gui/"
    },
@@ -333,7 +343,7 @@
    "id": "inventory_scroll",
    "title": "Inventory Scroll Mod",
    "category": "UI",
-   "rev": "1.1",
+   "rev": "1.2",
    "desc": "Every item grid scrolls with the mouse wheel and grows a row when it is nearly full: ITEMS and SPELLS, and Appearance and Accessories in Equip.",
    "files": {
     "inventory_scroll_mod/inventory_scroll.rpy": "apex_modpack/inventory_scroll.rpy"
@@ -343,8 +353,8 @@
    "id": "combat_helpers",
    "title": "Combat Helpers",
    "category": "Clothing",
-   "rev": "1.0",
-   "desc": "Green / Orange / Red accessories with 10% / 50% / 100% of Speedster's Blessing stats, for when the fights get too hard.",
+   "rev": "1.1",
+   "desc": "Green / Orange / Red accessories with 10% / 50% / 100% of Speedster's Blessing stats, for when the fights get too hard. Switched off, the helpers leave the inventory.",
    "files": {},
    "settings": [
     {
@@ -416,7 +426,7 @@
    "id": "fuse_catalog",
    "title": "Morden's Lab Craftable Catalog",
    "category": "UI",
-   "rev": "1.0",
+   "rev": "1.1",
    "desc": "In Morden's Lab, a CATALOG button between the glass capsules lists the upgrades you can make right now; click one to put both items in, then FUSE.",
    "files": {
     "fuse_catalog_mod/fuse_catalog.rpy": "apex_modpack/fuse_catalog.rpy"

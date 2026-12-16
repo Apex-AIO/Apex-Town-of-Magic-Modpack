@@ -1,4 +1,4 @@
-NEL'S TAUNT MOD for Town of Magic (made for 0.77.002)
+NEL'S TAUNT MOD for Town of Magic (made for 0.77.506)
 ====================================================
 What it does
   While Nel has possessed Celica and is auto-battling:
@@ -46,7 +46,7 @@ Works with the other mods (h-scene loop, clothing remover, HD sprites, stutter f
 Safety check (tom_mod_guard.rpy - included with every one of these mods, all copies identical)
   Copy tom_mod_guard.rpy into the game folder too (overwrite it if another mod already put it there).
   On every start it checks that the game functions this mod hooks into are exactly the ones it was made for
-  (game 0.77.002). If a game update changed them, the mod switches itself OFF and the game runs normally,
+  (game 0.77.506). If a game update changed them, the mod switches itself OFF and the game runs normally,
   and game/tom_mod_report.txt lists exactly what changed - send that file to get the mod updated.
   Switches (create an empty file with this name in the game folder):
     tom_mods_off.txt        turns every mod off

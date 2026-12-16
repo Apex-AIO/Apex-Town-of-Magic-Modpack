@@ -1,11 +1,11 @@
 <div align="center">
 
 # ⚗️ APEX'S MODPACK & MOD MANAGER
-### for Town of Magic v0.77.002 — 15 mods · a full mod manager · room for your own mods · many more mods to come
+### for Town of Magic v0.77.5 — 16 mods · a full mod manager · room for your own mods · many more mods to come
 
 [![Latest release](https://img.shields.io/github/v/release/Apex-AIO/Apex-Town-of-Magic-Modpack?style=for-the-badge&label=latest&color=ffc94d&labelColor=1a1522)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Apex-AIO/Apex-Town-of-Magic-Modpack/total?style=for-the-badge&color=9b6bff&labelColor=1a1522)](../../releases)
-[![Game version](https://img.shields.io/badge/Town_of_Magic-0.77.002-38d6f2?style=for-the-badge&labelColor=1a1522)](https://f95zone.to/threads/town-of-magic-v0-77-002-deimus.64257/)
+[![Game version](https://img.shields.io/badge/Town_of_Magic-0.77.5-38d6f2?style=for-the-badge&labelColor=1a1522)](https://f95zone.to/threads/64257/)
 [![Support](https://img.shields.io/badge/Buy_me_a_coffee-☕-ffdd00?style=for-the-badge&labelColor=1a1522)](https://buymeacoffee.com/apex_modding)
 
 <img src="docs/images/mm_main_menu.png" alt="Apex's Modpack Manager on the Town of Magic main menu" width="900">
@@ -16,12 +16,12 @@
 
 | Download | What's inside | Last updated | Version | Size |
 |---|---|:-:|:-:|--:|
-| **Apex_Modpack** | All 15 mods + the Mod Manager + the mods folder (templates and the modding guide) | 2026-11-02 | v1.6.2 | 0.4 MB |
+| **Apex_Modpack** | All 16 mods + the Mod Manager + the mods folder (templates and the modding guide) | 2026-12-16 | v1.7.0 | 0.4 MB |
 | **Apex_HD_Pack** part 1 of 3 | HD pictures for the HD x8 project (add-on, needs the modpack) | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 1.9 GB |
 | **Apex_HD_Pack** part 2 of 3 | HD pictures, continued. Install all three parts. | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 1.9 GB |
 | **Apex_HD_Pack** part 3 of 3 | HD pictures, the last part. | 2026-10-20 | [v1.5.2](../../releases/tag/v1.5.2) (unchanged) | 22 MB |
 
-<sub>The HD Pack did not change in 1.6.2: use the three parts from the [v1.5.2 release](../../releases/tag/v1.5.2). Install steps are on the release page. Made for Town of Magic 0.77.002.</sub>
+<sub>The HD Pack did not change in 1.7.0: use the three parts from the [v1.5.2 release](../../releases/tag/v1.5.2). Install steps are on the release page. Made for Town of Magic 0.77.5 (0.77.506).</sub>
 
 ### ☕ Enjoying it?
 Please support the game's developer, Deimus, first. If you'd still like to support the modpack's future development:
@@ -44,33 +44,33 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 #### ALL GAME ASSETS TO SCALE
 
-<img src="docs/images/progress.svg?v=335df509" alt="HD project progress" width="820">
+<img src="docs/images/progress.svg?v=ac5bc5e3" alt="HD project progress" width="820">
 
-<sub>An estimate of every game asset (the end goal). Updated with every release - v1.6.2, 2 Nov 2026.</sub>
+<sub>An estimate of every game asset (the end goal). Updated with every release - v1.7.0, 16 Dec 2026.</sub>
 
 #### CHARACTERS
 <sub>every pose, face, outfit and animation frame of every character and creature</sub>
 
-<img src="docs/images/progress_characters.svg?v=98add92a" alt="Characters" width="820">
+<img src="docs/images/progress_characters.svg?v=b9e29cda" alt="Characters" width="820">
 
 #### BACKGROUNDS
 <sub>locations, window views, lights, animated backgrounds and event pictures</sub>
 
-<img src="docs/images/progress_backgrounds.svg?v=e19d6c43" alt="Backgrounds" width="820">
+<img src="docs/images/progress_backgrounds.svg?v=16911226" alt="Backgrounds" width="820">
 
 #### INTERFACE & ICONS
 <sub>main menu art, world map, menus, item icons, symbols, effects and book pages</sub>
 
-<img src="docs/images/progress_interface.svg?v=ce9410a2" alt="Interface and icons" width="820">
+<img src="docs/images/progress_interface.svg?v=4fd56cbf" alt="Interface and icons" width="820">
 
 </div>
 
 <details>
-<summary><b>🧑‍🎨 Characters in detail — currently encountered in my own save (60 of 183 characters)</b></summary>
+<summary><b>🧑‍🎨 Characters in detail — currently encountered in my own save (57 of 183 characters)</b></summary>
 
 <div align="center">
 
-<img src="docs/images/progress/characters_celica.svg?v=dd7cca59" alt="Celica" width="700">
+<img src="docs/images/progress/characters_celica.svg?v=959be374" alt="Celica" width="700">
 
 <img src="docs/images/progress/characters_demoness.svg?v=6aaab48c" alt="Demoness" width="700">
 
@@ -93,8 +93,6 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 <img src="docs/images/progress/characters_selena.svg?v=f600fc32" alt="Selena" width="700">
 
 <img src="docs/images/progress/characters_fortune_teller.svg?v=a2c66566" alt="Fortune Teller" width="700">
-
-<img src="docs/images/progress/characters_jack.svg?v=91b59e7d" alt="Jack" width="700">
 
 <img src="docs/images/progress/characters_drylia.svg?v=f059ab51" alt="Drylia" width="700">
 
@@ -126,19 +124,13 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <img src="docs/images/progress/characters_puppet.svg?v=645444fa" alt="Puppet" width="700">
 
-<img src="docs/images/progress/characters_joanna.svg?v=5140c5b0" alt="Joanna" width="700">
-
-<img src="docs/images/progress/characters_phineas_pholly.svg?v=f65538c7" alt="Phineas Pholly" width="700">
-
-<img src="docs/images/progress/characters_avalloc.svg?v=a88a956c" alt="Avalloc" width="700">
-
 <img src="docs/images/progress/characters_silgri.svg?v=df6aff7f" alt="Silgri" width="700">
+
+<img src="docs/images/progress/characters_jack.svg?v=ed3d1ab5" alt="Jack" width="700">
 
 <img src="docs/images/progress/characters_marlene.svg?v=92e0a34a" alt="Marlene" width="700">
 
 <img src="docs/images/progress/characters_manfred.svg?v=456f73ce" alt="Manfred" width="700">
-
-<img src="docs/images/progress/characters_godrin.svg?v=8e03c29c" alt="Godrin" width="700">
 
 <img src="docs/images/progress/characters_fisherman.svg?v=5c829237" alt="Fisherman" width="700">
 
@@ -160,6 +152,8 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <img src="docs/images/progress/characters_mimic.svg?v=7651edd8" alt="Mimic" width="700">
 
+<img src="docs/images/progress/characters_godrin.svg?v=c077daa9" alt="Godrin" width="700">
+
 <img src="docs/images/progress/characters_alraune.svg?v=41d4d120" alt="Alraune" width="700">
 
 <img src="docs/images/progress/characters_elandorr.svg?v=5ba983f9" alt="Elandorr" width="700">
@@ -178,21 +172,21 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <img src="docs/images/progress/characters_slime.svg?v=3b9812ed" alt="Slime" width="700">
 
-<img src="docs/images/progress/characters_balloon.svg?v=9750c696" alt="Balloon" width="700">
-
-<img src="docs/images/progress/characters_alchemy_shop_keeper.svg?v=2064bf08" alt="Alchemy Shop Keeper" width="700">
-
-<img src="docs/images/progress/characters_accessory_shop_keeper.svg?v=4ac65a45" alt="Accessory Shop Keeper" width="700">
-
-<img src="docs/images/progress/characters_magic_shop_keeper.svg?v=d9ed28d8" alt="Magic Shop Keeper" width="700">
-
 <img src="docs/images/progress/characters_traveler.svg?v=6ffd9de9" alt="Traveler" width="700">
 
-<img src="docs/images/progress/characters_walter_turner.svg?v=3cd33961" alt="Walter Turner" width="700">
+<img src="docs/images/progress/characters_joanna.svg?v=363b64ea" alt="Joanna" width="700">
+
+<img src="docs/images/progress/characters_accessory_shop_keeper.svg?v=b4f53b74" alt="Accessory Shop Keeper" width="700">
+
+<img src="docs/images/progress/characters_magic_shop_keeper.svg?v=ff75ab4f" alt="Magic Shop Keeper" width="700">
+
+<img src="docs/images/progress/characters_phineas_pholly.svg?v=3c412636" alt="Phineas Pholly" width="700">
+
+<img src="docs/images/progress/characters_avalloc.svg?v=e9876d10" alt="Avalloc" width="700">
 
 </div>
 
-<sub>Not encountered yet (123): Baron Everard, Bee-Girl, Bellona, Blightbloom, Booty, Busty, Capt. Ceres, Cedric, Celestian, Celica (child), Celica (fairy), Cellshroom, Cephrina, Cindy, Clara, Cozzy, Dark Cape, Dark Painting, Demon Sloth Blimp, Demon Sloth Dick, Domenea, Dwarf Guard, Dwarf Watch, Eeris, Elaran, Elith, Elize, Elyrana, Emma, Envy, Envy Demon, Fargrim, Faylen (spirit), Fire Golem, Fire Wyvern, Forest Hermit, Gaius, Galgatin, Galiene (spirit), Gavin, Genie, Genie Celica, Glace, Gluttony Demon, Gluttony's Tongue, Golem, Gorgroth, Graham, Greed Demon, Grimm, Grimmerock, Huge Slime, Ice Armor, Ice Golem, Inara, Kael, King Therbin, Kitsune, Layla, Lena, Leraie, Liamspirit, Lilith, Lily, Lucina, Luna, Lust, Lust Demon, Lyra, Lysander, Madame Samira, Mana Stalker, Margarilda, Masked Dwarf, Mindflayer, Mirania, Miriam, Nahla, Noctriel, Noctyra, Noxtar, Oberon, Penelope, Phantom Pirate, Phantom Sword, Pirate, Pixella, Pride Demon, Prince Rajak, Puck, Queen Brynja, Richard, Roderick, Rurik, Rusty, Saya, Shade, Skull Imp, Sloth Demon, Succubus, Sylphie, Sylvia, Talkstone, Tentaknight, Tessa, Topi, Trixi, Umbral Groper, Undead, Vaerandor, Valen, Velvetia, Vera, Violet, Vivi, Vivi's Panties, Voidgazer, Vorath, Warden, Wrath Demon, Xantherus, Yaiba, Zaid</sub>
+<sub>Not encountered yet (126): Alchemy Shop Keeper, Balloon, Baron Everard, Bee-Girl, Bellona, Blightbloom, Booty, Busty, Capt. Ceres, Cedric, Celestian, Celica (child), Celica (fairy), Cellshroom, Cephrina, Cindy, Clara, Cozzy, Dark Cape, Dark Painting, Demon Sloth Blimp, Demon Sloth Dick, Domenea, Dwarf Guard, Dwarf Watch, Eeris, Elaran, Elith, Elize, Elyrana, Emma, Envy, Envy Demon, Fargrim, Faylen (spirit), Fire Golem, Fire Wyvern, Forest Hermit, Gaius, Galgatin, Galiene (spirit), Gavin, Genie, Genie Celica, Glace, Gluttony Demon, Gluttony's Tongue, Golem, Gorgroth, Graham, Greed Demon, Grimm, Grimmerock, Huge Slime, Ice Armor, Ice Golem, Inara, Kael, King Therbin, Kitsune, Layla, Lena, Leraie, Liamspirit, Lilith, Lily, Lucina, Luna, Lust, Lust Demon, Lyra, Lysander, Madame Samira, Mana Stalker, Margarilda, Masked Dwarf, Mindflayer, Mirania, Miriam, Nahla, Noctriel, Noctyra, Noxtar, Oberon, Penelope, Phantom Pirate, Phantom Sword, Pirate, Pixella, Pride Demon, Prince Rajak, Puck, Queen Brynja, Richard, Roderick, Rurik, Rusty, Saya, Shade, Skull Imp, Sloth Demon, Succubus, Sylphie, Sylvia, Talkstone, Tentaknight, Tessa, Topi, Trixi, Umbral Groper, Undead, Vaerandor, Valen, Velvetia, Vera, Violet, Vivi, Vivi's Panties, Voidgazer, Vorath, Walter Turner, Warden, Wrath Demon, Xantherus, Yaiba, Zaid</sub>
 
 </details>
 
@@ -201,7 +195,7 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <div align="center">
 
-<img src="docs/images/progress/backgrounds_locations.svg?v=6c2508c3" alt="Locations" width="700">
+<img src="docs/images/progress/backgrounds_locations.svg?v=87a01b5e" alt="Locations" width="700">
 
 <img src="docs/images/progress/backgrounds_animated_backgrounds.svg?v=b1d14f2a" alt="Animated backgrounds" width="700">
 
@@ -216,11 +210,11 @@ Please support the game's developer, Deimus, first. If you'd still like to suppo
 
 <div align="center">
 
-<img src="docs/images/progress/interface_world_map.svg?v=3973b778" alt="World map" width="700">
+<img src="docs/images/progress/interface_world_map.svg?v=4771631a" alt="World map" width="700">
 
-<img src="docs/images/progress/interface_item_icons_and_symbols.svg?v=5f275012" alt="Item icons and symbols" width="700">
+<img src="docs/images/progress/interface_item_icons_and_symbols.svg?v=7f905d62" alt="Item icons and symbols" width="700">
 
-<img src="docs/images/progress/interface_menus_and_frames.svg?v=dcf86217" alt="Menus and frames" width="700">
+<img src="docs/images/progress/interface_menus_and_frames.svg?v=0724ed2c" alt="Menus and frames" width="700">
 
 <img src="docs/images/progress/interface_effects.svg?v=938f1142" alt="Effects" width="700">
 
@@ -568,12 +562,10 @@ The **Equip > Appearance** tab is open from the very start, on new games and on 
 </details>
 
 <details>
-<summary><b>❌ Clothing Remover (r1.6)</b></summary>
+<summary><b>❌ Clothing Remover (r1.7)</b></summary>
 <div align="center">
 
-**Red-X Shoes / Top / Pants:** equippable "nothing" items that fully remove that clothing, including its protective combat states, so she stays exposed. Stats: Allure/Lewdness +25; Willpower, Cooldown, Arcane and Speed −25.
-
-**Click to remove:** in **Equip > Appearance**, click a piece in the EQUIPPED list to take it off, click again to put it back. Taking off a bra or panties also takes off the top or pants over it. Violet's suits and hair are left alone. (The game only allows this where changing clothes is allowed, e.g. not in hostile places.)
+**Red-X Shoes / Top / Pants:** equippable "nothing" items that fully remove that clothing, including its protective combat states, so she stays exposed. Stats: Allure/Lewdness +25; Willpower, Cooldown, Arcane and Speed −25. Switch the mod off and the red-X items leave the inventory.
 
 ⚙️ **Settings:** red-X stat strength.
 
@@ -583,10 +575,19 @@ The **Equip > Appearance** tab is open from the very start, on new games and on 
 </details>
 
 <details>
-<summary><b>♾️ Combat Helpers (r1.0)</b></summary>
+<summary><b>🖱️ Click-to-Remove Clothing (r1.0)</b></summary>
 <div align="center">
 
-**Green / Orange / Red** accessories with 10% / 50% / 100% of Speedster's Blessing stats, for when the fights get too hard. One at a time; they aren't drawn on her.
+In **Equip > Appearance**, click a piece in the EQUIPPED list to take it off, click again to put it back. Her stats stay the same, and the piece **stays off after battles** (and at the tailor or with the garment guardian) until you click it again or change clothes. Taking off a bra or panties also takes off the top or pants over it. Violet's suits and hair are left alone. (The game only allows this where changing clothes is allowed, e.g. not in hostile places.) Its own switch, separate from the Clothing Remover.
+
+</div>
+</details>
+
+<details>
+<summary><b>♾️ Combat Helpers (r1.1)</b></summary>
+<div align="center">
+
+**Green / Orange / Red** accessories with 10% / 50% / 100% of Speedster's Blessing stats, for when the fights get too hard. One at a time; they aren't drawn on her. Switch the mod off and they leave the inventory.
 
 ⚙️ **Settings:** the strength of each helper.
 
@@ -614,7 +615,7 @@ Removes the short **~0.2–0.4 s freezes** in battle: when a character changes p
 </details>
 
 <details>
-<summary><b>🖼️ HD x8 Upscale Project (r0.7) — VERY EARLY WIP</b></summary>
+<summary><b>🖼️ HD x8 Upscale Project (r0.8) — VERY EARLY WIP</b></summary>
 <div align="center">
 
 AI-upscaled HD pictures, used automatically when your window is bigger than 1066×600 (1080p, 1440p, 4K). All backgrounds and **all menus, icons, symbols, the main menu and the world map** are done; characters are done a block at a time — see **HD Project progress** above. Needs the **Apex_HD_Pack** download.
@@ -635,7 +636,7 @@ AI-upscaled HD pictures, used automatically when your window is bigger than 1066
 <blockquote>
 
 <details>
-<summary><b>🎒 Inventory Scroll Mod (r1.1)</b></summary>
+<summary><b>🎒 Inventory Scroll Mod (r1.2)</b></summary>
 <div align="center">
 
 Every item grid scrolls with the **mouse wheel** instead of paging with arrows, and grows a new row whenever it's nearly full (7 of 9 squares, 10 of 12, ...): **ITEMS** and **SPELLS**, and **Appearance** and **Accessories** in Equip.
@@ -646,7 +647,7 @@ Every item grid scrolls with the **mouse wheel** instead of paging with arrows, 
 </details>
 
 <details>
-<summary><b>🧪 Morden's Lab Craftable Catalog (r1.0)</b></summary>
+<summary><b>🧪 Morden's Lab Craftable Catalog (r1.1)</b></summary>
 <div align="center">
 
 In Morden's Lab, a **CATALOG** button appears between the two glass capsules. It lists **only the upgrades you can make right now** (both ingredients owned and usable). Click one and both items are put in Item 1 and Item 2 — then press **FUSE** as usual. Each ingredient says where it is ("Equip > Accessories", "worn"). The recipes come straight from the game, so they're always exact, even after game updates.
@@ -703,6 +704,13 @@ Move around the map with **W, A, S, D** as well as the arrow keys. The big purpl
 
 <details>
 <summary><b>Changelog</b></summary>
+
+**v1.7.0**
+- Updated for **Town of Magic 0.77.5** (0.77.506, Ren'Py 8.6): every mod checked against the new game and tested in it
+- New mod: **Click-to-Remove Clothing** (split from the Clothing Remover, its own switch): pieces you take off stay off after battles
+- Fixed: switching off the Clothing Remover or Combat Helpers now takes their items out of the inventory
+- Fixed: the Craftable Catalog wrote "i_silver_ore is not defined" errors on the main menu (issue #2)
+- HD: 73 pictures the game update redrew show the new original until they are upscaled again (an older HD file would show the old art)
 
 **v1.6.2**
 - Fixed: the Mod Manager crashed on some systems (a missing graphics feature) when HD pictures were on: its background is no longer blurred
@@ -774,7 +782,7 @@ Move around the map with **W, A, S, D** as well as the arrow keys. The big purpl
 **Does it work with my saves?** Yes, old saves and new games. Removing the pack doesn't break saves either.<br>
 **Can I use only some mods?** Yes — switch the rest off in the manager.<br>
 **Do I need the HD pack?** No. Without it the game looks as usual; the HD x8 mod just has nothing to show.<br>
-**Does it work on other versions?** It's made for 0.77.002. On newer versions Apex's mods switch themselves off until you choose to test them.<br>
+**Does it work on other versions?** It's made for 0.77.5 (0.77.506). On newer versions Apex's mods switch themselves off until you choose to test them.<br>
 **Can I share my own mods?** Yes — zip your mod's folder; others drop it into their `mods` folder.<br>
 **Android / Mac?** Only tested on Windows.
 </details>

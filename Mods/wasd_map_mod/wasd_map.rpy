@@ -11,7 +11,7 @@
 init 998 python:
     WASD_OK = tom_mod_ok('wasd_map', hooks=['get_button_keysymlist'], needs=[])
 
-init 1000 python:
+init 999 python:
     if WASD_OK:
         _wasd_keys = {"MAP NORTH": "K_w", "MAP WEST": "K_a", "MAP SOUTH": "K_s", "MAP EAST": "K_d"}
         _wasd_orig_keysymlist = get_button_keysymlist

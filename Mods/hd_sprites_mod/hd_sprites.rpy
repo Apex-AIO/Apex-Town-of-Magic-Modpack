@@ -43,6 +43,28 @@ init 5 python:
 
         _hd_has = {}
 
+        # ---- pictures a game update redrew (hd_stale.rpy, written by Tools/upscale/hd_stale.py): until they are
+        # upscaled again, an older HD pack's file would show the OLD art - those draw the game's own new picture
+        _HD_STALE = getattr(store, "APEX_HD_STALE", frozenset())
+
+        def _hd_is_stale(name):
+            n = name.replace("\\", "/").lower()
+            return n in _HD_STALE or (n.startswith("images/") and n[7:] in _HD_STALE)
+
+        if _HD_STALE and hasattr(_hd_im.Image, "get_oversampled_image"):
+            _hd_gos = getattr(_hd_im.Image, "_apex_orig_gos", None) or _hd_im.Image.get_oversampled_image
+            _hd_im.Image._apex_orig_gos = _hd_gos            # kept on the class: a script reload never wraps twice
+
+            def _hd_get_oversampled_image(self):
+                try:
+                    if _hd_is_stale(self.filename):
+                        return self
+                except Exception:
+                    pass
+                return _hd_gos(self)
+
+            _hd_im.Image.get_oversampled_image = _hd_get_oversampled_image
+
         def _hd_has_hd(d):
             # True if d is a file image with an @2/@4 version
             if isinstance(d, str):
@@ -50,6 +72,8 @@ init 5 python:
             elif isinstance(d, _hd_im.Image):
                 key = d.filename
             else:
+                return False
+            if _hd_is_stale(key):
                 return False
             if key not in _hd_has:
                 base, _, ext = key.rpartition(".")
